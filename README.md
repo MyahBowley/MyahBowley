@@ -41,7 +41,20 @@ Some of the coding languages I'm proficient in are:
 - Node.js
 - Gradle
 - WPlocal 
-
+<!--
+| Languages | Tools         | Frameworks   |
+| ---       | ---           | ---          |
+| C         | Git           | React        |
+| C++       | Docker        | Bootstrap    |
+| C#        | npm           | .NET         | 
+| Java      | Node.js       |              |
+| Python    | Gradle        |              |
+| JavaScript | MongoDB      |              |
+| HTML      |               |              |
+| CSS       |               |              |  
+| Kotlin    |               |              |
+| Razor     |               |              |
+-->
 ## Conclusion
 Thank you for viewing my profile README! Maybe one day we will have the pleasure to work together!
 <!--
