@@ -28,19 +28,24 @@ Some of the coding languages I'm proficient in are:
 - Kotlin
 - Razor
 
-## Frameworks
+## Frameworks & Tools
 - React
 - Bootstrap
 - .NET
-
-## Tools
 - git
 - Docker
 - npm
+- PostgreSQL
 - MongoDB
 - Node.js
 - Gradle
-- WPlocal 
+- WPlocal
+
+## Technical Skills
+- Azure
+- AWS
+- Databases: SQL & NoSQL
+- Windows & Linux OS
 <!--
 | Languages | Tools         | Frameworks   |
 | ---       | ---           | ---          |
