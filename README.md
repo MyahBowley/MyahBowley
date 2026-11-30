@@ -31,7 +31,8 @@ Some of the coding languages I'm proficient in are:
 ## Frameworks & Tools
 - React
 - Bootstrap
-- .NET
+- ASP.NET Core MVC
+- Entity Framework
 - git
 - Docker
 - npm
